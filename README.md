@@ -1,4 +1,5 @@
-# Compresseur multimodal (TEXTE / IMAGE / AUDIO / VIDÉO)
+# RAZANADRAKOTO VATOSOA SEDERA 7028
+## Compresseur multimodal (TEXTE / IMAGE / AUDIO / VIDÉO)
 
 Un seul programme teste plusieurs codecs pour chaque type de fichier, recherche
 automatiquement les meilleurs paramètres, vérifie les contraintes de qualité et
