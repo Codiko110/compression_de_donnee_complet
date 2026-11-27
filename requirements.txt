@@ -1,0 +1,21 @@
+# Dépendances Python (Python 3.10+)
+numpy>=1.24
+scipy>=1.11
+scikit-image>=0.21
+opencv-python>=4.8
+Pillow>=10.0
+brotli>=1.1
+
+# Optionnelles : le programme fonctionne sans elles grâce aux replis automatiques
+#   - lz4 absent            -> LZ4 HC ignoré (xz/brotli/7z restent disponibles)
+#   - py7zr absent          -> les archives 7z utilisent le CLI `7z` (présent ici)
+#   - pillow-avif-plugin    -> AVIF via OpenCV ou ffmpeg/libaom
+#   - pillow-jxl-plugin     -> JPEG XL via ffmpeg/libjxl
+#   - soundfile absent      -> audio décodé via ffmpeg
+#   - customtkinter absent  -> l'interface utilise le tkinter standard (ttk)
+lz4>=4.3
+py7zr>=0.20
+soundfile>=0.12
+pillow-avif-plugin>=1.4
+pillow-jxl-plugin>=1.3
+customtkinter>=5.2

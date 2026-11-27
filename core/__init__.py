@@ -1,0 +1,1 @@
+"""Noyau de compression multimédia."""
